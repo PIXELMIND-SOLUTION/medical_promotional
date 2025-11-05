@@ -96,15 +96,15 @@ const Footer = () => {
                   <div className="relative">
                     {/* Gradient Background */}
                     <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-500 rounded-2xl blur-md opacity-70 scale-110 animate-pulse-slow"></div>
-                    
+
                     {/* Logo Image with Continuous Animations */}
                     <div className="relative w-12 h-12 bg-white rounded-2xl flex items-center justify-center animate-float">
-                      <img 
-                        src={logo} 
+                      <img
+                        src={logo}
                         alt="Clynix Pharmacy Logo"
                         className="w-10 h-10 object-contain animate-gentle-scale"
                       />
-                      
+
                       {/* Continuous Pulse Ring Effect */}
                       <div className="absolute inset-0 border-2 border-cyan-400 rounded-2xl animate-ping-slow opacity-30"></div>
                     </div>
@@ -114,7 +114,7 @@ const Footer = () => {
                     <div className="absolute -bottom-1 -left-1 w-2 h-2 bg-purple-400 rounded-full animate-ping delay-700"></div>
                     <div className="absolute -top-1 -left-1 w-1 h-1 bg-cyan-300 rounded-full animate-ping delay-1400"></div>
                   </div>
-                  
+
                   <div>
                     <h3 className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
                       CLYNIX
@@ -123,10 +123,10 @@ const Footer = () => {
                   </div>
                 </div>
                 <p className="text-gray-300 mb-6 leading-relaxed">
-                  Delivering authentic medicines to your doorstep with 2-hour delivery promise. 
+                  Delivering authentic medicines to your doorstep with 2-hour delivery promise.
                   Your health and safety are our top priorities.
                 </p>
-                
+
                 {/* Contact Info */}
                 <div className="space-y-2 mb-6">
                   <div className="flex items-center space-x-2 text-gray-300">
@@ -135,14 +135,15 @@ const Footer = () => {
                   </div>
                   <div className="flex items-center space-x-2 text-gray-300">
                     <span>🏢</span>
-                    <span className="text-sm">Chennai, India</span>
+                    <span className="text-sm">Sri Datta Medical & General Stores, Madhavapatnam</span>
                   </div>
                   <div className="flex items-center space-x-2 text-gray-300">
                     <span>📞</span>
-                    <span className="text-sm">+1 (555) 123-4567</span>
+                    <span className="text-sm">+91 7013914488</span>
                   </div>
                 </div>
-                
+
+
                 {/* Social Links */}
                 <div className="flex space-x-4">
                   {socialLinks.map((social, index) => (
@@ -204,7 +205,7 @@ const Footer = () => {
                 { icon: '🔒', text: 'Secure Payments', sub: 'Safe & Encrypted' },
                 { icon: '👨‍⚕️', text: 'Pharmacy Support', sub: '24/7 Available' }
               ].map((feature, index) => (
-                <div 
+                <div
                   key={index}
                   className="text-center p-4 bg-white/5 backdrop-blur-sm rounded-xl border border-white/10 hover:bg-white/10 transition-all duration-300 hover:scale-105 group"
                 >
@@ -224,7 +225,7 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             {/* Copyright */}
             <div className="text-gray-400 text-sm">
-              © {currentYear} Clynix Pharmacy. All rights reserved. 
+              © {currentYear} Clynix Pharmacy. All rights reserved.
               <span className="text-cyan-400 ml-2">Delivering Health to Your Doorstep</span>
             </div>
 

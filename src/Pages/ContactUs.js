@@ -24,7 +24,7 @@ const ContactUs = () => {
       icon: '📞',
       title: 'Call Us',
       description: 'Speak directly with our pharmacy support team',
-      details: '+1 (555) 123-4567',
+      details: '+91 7013914488',
       gradient: 'from-purple-400 to-pink-500'
     },
     {
@@ -38,7 +38,7 @@ const ContactUs = () => {
       icon: '🏢',
       title: 'Visit Us',
       description: 'Our headquarters location for any inquiries',
-      details: 'Chennai, India',
+      details: 'Sri Datta Medical & General Stores, Madhavapatnam, India',
       gradient: 'from-orange-400 to-red-500'
     }
   ];
@@ -282,20 +282,27 @@ const ContactUs = () => {
                 <label className="block text-white font-medium mb-2 group-hover:text-cyan-300 transition-colors duration-300 text-sm">
                   Subject *
                 </label>
-                <select
-                  name="subject"
-                  value={formData.subject}
-                  onChange={handleInputChange}
-                  required
-                  className="w-full bg-white/5 border border-white/20 rounded-xl px-4 py-2 text-white focus:outline-none focus:border-cyan-400 focus:bg-white/10 transition-all duration-300 backdrop-blur-sm text-sm"
-                >
-                  <option value="">Select a topic</option>
-                  <option value="order">Medicine Order</option>
-                  <option value="delivery">Delivery Inquiry</option>
-                  <option value="prescription">Prescription Help</option>
-                  <option value="support">Customer Support</option>
-                  <option value="other">Other</option>
-                </select>
+                <div className="relative">
+                  <select
+                    name="subject"
+                    value={formData.subject}
+                    onChange={handleInputChange}
+                    required
+                    className="w-full bg-gradient-to-r from-cyan-500/20 to-purple-600/20 border border-white/20 rounded-xl px-4 py-2 text-white focus:outline-none focus:border-cyan-400 focus:bg-gradient-to-r focus:from-cyan-500/30 focus:to-purple-600/30 transition-all duration-300 backdrop-blur-sm text-sm appearance-none"
+                  >
+                    <option value="" className="bg-gray-800">Select a topic</option>
+                    <option value="order" className="bg-gray-800">Medicine Order</option>
+                    <option value="delivery" className="bg-gray-800">Delivery Inquiry</option>
+                    <option value="prescription" className="bg-gray-800">Prescription Help</option>
+                    <option value="support" className="bg-gray-800">Customer Support</option>
+                    <option value="other" className="bg-gray-800">Other</option>
+                  </select>
+                  <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-cyan-400">
+                    <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </div>
+                </div>
               </div>
 
               <div className="group">
@@ -343,7 +350,7 @@ const ContactUs = () => {
               📧 Email: simcurarx@gmail.com
             </div>
             <div className="text-white font-bold text-lg bg-blue-500/20 px-4 py-2 rounded-xl border border-blue-400/50">
-              🏢 Address: Chennai, India
+              🏢 Address: Sri Datta Medical & General Stores, Madhavapatnam, India
             </div>
           </div>
           <p className="text-gray-400 text-xs mt-3">
