@@ -24,7 +24,7 @@ const ContactUs = () => {
       icon: '📞',
       title: 'Call Us',
       description: 'Speak directly with our pharmacy support team',
-      details: '+91 7013914488',
+      details: '+91 8309056333',
       gradient: 'from-purple-400 to-pink-500'
     },
     {
@@ -34,13 +34,6 @@ const ContactUs = () => {
       details: 'Available 24/7',
       gradient: 'from-green-400 to-teal-500'
     },
-    {
-      icon: '🏢',
-      title: 'Visit Us',
-      description: 'Our headquarters location for any inquiries',
-      details: 'Sri Datta Medical & General Stores, Madhavapatnam, India',
-      gradient: 'from-orange-400 to-red-500'
-    }
   ];
 
   const faqs = [
@@ -348,9 +341,6 @@ const ContactUs = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <div className="text-white font-bold text-lg bg-green-500/20 px-4 py-2 rounded-xl border border-green-400/50">
               📧 Email: simcurarx@gmail.com
-            </div>
-            <div className="text-white font-bold text-lg bg-blue-500/20 px-4 py-2 rounded-xl border border-blue-400/50">
-              🏢 Address: Sri Datta Medical & General Stores, Madhavapatnam, India
             </div>
           </div>
           <p className="text-gray-400 text-xs mt-3">

@@ -135,11 +135,10 @@ const Footer = () => {
                   </div>
                   <div className="flex items-center space-x-2 text-gray-300">
                     <span>🏢</span>
-                    <span className="text-sm">Sri Datta Medical & General Stores, Madhavapatnam</span>
                   </div>
                   <div className="flex items-center space-x-2 text-gray-300">
                     <span>📞</span>
-                    <span className="text-sm">+91 7013914488</span>
+                    <span className="text-sm">+91 8309056333</span>
                   </div>
                 </div>
 
